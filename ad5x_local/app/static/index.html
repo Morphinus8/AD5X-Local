@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <base href="__BASE__"><meta name="theme-color" content="#101713">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>AD5X Local</title><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=0.1.61">
+  <script src="app.js?v=0.1.61" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar"><a class="brand" href="./"><img src="icon.svg" alt=""><span>AD5X<span class="brand-sub">LOCAL</span></span></a>
+      <p class="side-caption">TWOJE STUDIO DRUKU</p><nav class="desktop-nav" aria-label="Nawigacja główna"></nav>
+      <div class="local-note"><span class="signal-dot"></span><strong>Bez chmury producenta</strong><p>Twoja drukarka.<br>Twoja domowa sieć.</p></div>
+      <span class="side-version">COMMUNITY EDITION · 0.1</span>
+    </aside>
+    <main>
+      <header class="topbar"><span class="eyebrow">DOMOWE STUDIO / AD5X</span><div><span id="mode" class="badge">Łączenie…</span><button class="icon-button" id="refresh" title="Odśwież" aria-label="Odśwież">↻</button></div></header>
+      <div class="title-row"><div><p class="eyebrow" id="view-kicker">WSZYSTKO POD KONTROLĄ</p><h1 id="view-title">Twoja drukarka.</h1></div><button id="install" class="button secondary" hidden>Zainstaluj na telefonie ↗</button></div>
+      <div id="notice" class="notice" role="status" hidden></div><p id="print-notification-banner" class="notice" role="status" hidden></p>
+      <section id="login" class="login card" hidden><span class="eyebrow">PRYWATNE POŁĄCZENIE</span><h2>Witaj w swoim studio.</h2><p>Zaloguj się przez panel Home Assistant lub użyj osobnego hasła aplikacji.</p><form id="login-form"><label for="password">Hasło aplikacji</label><input id="password" type="password" autocomplete="current-password" required><button class="button primary" type="submit">Zaloguj się →</button></form></section>
+      <section id="printer-view" class="view">
+        <div class="overview-grid">
+          <article class="hero card"><div class="hero-head"><div><span id="printer-state" class="state-label">● Łączenie</span><h2>FlashForge AD5X</h2><p id="job-name">Oczekiwanie na dane drukarki</p></div><span class="hero-model">01</span></div>
+            <div class="printer-art"><svg class="photo-filter-defs" width="0" height="0" aria-hidden="true"><defs><filter id="ad5x-photo-alpha" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -10 -10 -10 0 29.1" result="whiteKey"/><feComposite in="SourceGraphic" in2="whiteKey" operator="in"/></filter><clipPath id="winding-1" clipPathUnits="objectBoundingBox"><path d="M .707 .346 C .733 .346 .753 .344 .777 .344 L .771 .351 C .745 .373 .734 .427 .735 .472 C .736 .516 .747 .544 .761 .558 L .704 .557 C .660 .553 .650 .506 .652 .456 C .653 .405 .676 .353 .707 .346 Z"/></clipPath><clipPath id="winding-2" clipPathUnits="objectBoundingBox"><path d="M .701 .601 L .766 .603 C .742 .623 .731 .666 .730 .712 C .729 .754 .737 .789 .751 .809 L .697 .809 C .665 .806 .649 .763 .651 .719 C .652 .672 .666 .621 .701 .601 Z"/></clipPath><clipPath id="winding-3" clipPathUnits="objectBoundingBox"><path d="M .830 .562 L .896 .563 C .876 .585 .863 .625 .861 .666 C .861 .702 .868 .729 .880 .751 L .832 .751 C .828 .704 .831 .663 .813 .625 C .811 .601 .818 .576 .830 .562 Z"/></clipPath><clipPath id="winding-4" clipPathUnits="objectBoundingBox"><path d="M .845 .326 L .908 .325 C .890 .343 .877 .390 .875 .432 C .875 .472 .881 .503 .893 .521 L .840 .520 C .823 .519 .824 .501 .826 .477 C .835 .425 .828 .384 .839 .355 Z"/></clipPath><filter id="filament-photo-1" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4 8 -4 0 -.12" result="material"/><feColorMatrix in="SourceGraphic" type="saturate" values="0" result="texture"/><feComponentTransfer in="texture" result="lightTexture"><feFuncR type="linear" slope=".7" intercept=".35"/><feFuncG type="linear" slope=".7" intercept=".35"/><feFuncB type="linear" slope=".7" intercept=".35"/></feComponentTransfer><feFlood id="filament-paint-1" flood-color="#808080" result="paint"/><feBlend in="paint" in2="lightTexture" mode="multiply" result="tinted"/><feComposite in="tinted" in2="material" operator="in"/></filter><filter id="filament-photo-2" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 -5 0 -.12" result="material"/><feColorMatrix in="SourceGraphic" type="saturate" values="0" result="texture"/><feComponentTransfer in="texture" result="lightTexture"><feFuncR type="linear" slope=".7" intercept=".35"/><feFuncG type="linear" slope=".7" intercept=".35"/><feFuncB type="linear" slope=".7" intercept=".35"/></feComponentTransfer><feFlood id="filament-paint-2" flood-color="#808080" result="paint"/><feBlend in="paint" in2="lightTexture" mode="multiply" result="tinted"/><feComposite in="tinted" in2="material" operator="in"/></filter><filter id="filament-photo-3" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 -3 6 0 -.12" result="material"/><feColorMatrix in="SourceGraphic" type="saturate" values="0" result="texture"/><feComponentTransfer in="texture" result="lightTexture"><feFuncR type="linear" slope=".7" intercept=".35"/><feFuncG type="linear" slope=".7" intercept=".35"/><feFuncB type="linear" slope=".7" intercept=".35"/></feComponentTransfer><feFlood id="filament-paint-3" flood-color="#808080" result="paint"/><feBlend in="paint" in2="lightTexture" mode="multiply" result="tinted"/><feComposite in="tinted" in2="material" operator="in"/></filter><filter id="filament-photo-4" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 -4 -4 0 -.12" result="material"/><feColorMatrix in="SourceGraphic" type="saturate" values="0" result="texture"/><feComponentTransfer in="texture" result="lightTexture"><feFuncR type="linear" slope=".7" intercept=".35"/><feFuncG type="linear" slope=".7" intercept=".35"/><feFuncB type="linear" slope=".7" intercept=".35"/></feComponentTransfer><feFlood id="filament-paint-4" flood-color="#808080" result="paint"/><feBlend in="paint" in2="lightTexture" mode="multiply" result="tinted"/><feComposite in="tinted" in2="material" operator="in"/></filter></defs></svg><div class="printer-photo"><img class="printer-photo-base" src="ad5x-clean.png" width="956" height="1280" alt="Zdjęcie poglądowe FlashForge AD5X"><div class="photo-spool-colors" aria-hidden="true"><i hidden id="spool-tint-1"></i><i hidden id="spool-tint-2"></i><i hidden id="spool-tint-3"></i><i hidden id="spool-tint-4"></i></div><div id="job-preview" class="job-preview" hidden><img id="job-preview-image" width="85" height="85" alt=""><img id="job-preview-shadow" width="85" height="85" alt=""></div></div><div class="photo-ifs-actions"><div id="photo-ifs" class="photo-ifs" aria-label="Aktualne kolory slotów IFS"></div><button id="open-ifs" type="button" class="text-button">Pokaż IFS ↗</button></div></div>
+<div id="next-print" class="next-print" hidden></div><div class="hero-bottom"><div><span class="eyebrow">POSTĘP WYDRUKU</span><strong id="progress">—<small>%</small></strong></div><div class="remaining"><span class="eyebrow">POZOSTAŁO</span><strong id="remaining">—</strong></div></div><div class="progress-track"><div id="progress-fill"></div></div>
+            <div class="hero-foot"><span id="layers">Warstwa — / —</span><span id="freshness">Oczekiwanie na odczyt</span></div>
+          </article>
+          <div class="right-column"><article class="card temperatures"><div class="section-heading"><h2>Temperatury</h2><span class="quiet">NA ŻYWO</span></div><div class="temp-row"><div class="temp-icon">♨</div><div><span>Dysza</span><strong id="nozzle">—<small>°C</small></strong></div><span class="temp-target" id="nozzle-target">cel —°</span></div><div class="mini-track"><i id="nozzle-fill"></i></div><div class="temp-row"><div class="temp-icon">▱</div><div><span>Stół roboczy</span><strong id="bed">—<small>°C</small></strong></div><span class="temp-target" id="bed-target">cel —°</span></div><div class="mini-track"><i id="bed-fill"></i></div><section class="print-tuning" aria-label="Regulacja wydruku"><h3>Prędkość i chłodzenie</h3><p id="tuning-status" class="quiet" aria-live="polite"></p><div class="tuning-row"><label for="tuning-speed">Prędkość (%)</label><input id="tuning-speed" type="number" min="25" max="100" step="1" value="100"><button id="apply-speed" class="button secondary">Ustaw</button></div><div class="tuning-row"><label for="tuning-fan">Wentylator modelu (%)</label><input id="tuning-fan" type="number" min="0" max="100" step="1" value="0"><button id="apply-fan" class="button secondary">Ustaw</button></div><div class="tuning-row"><label for="tuning-chamber">Wyjście wentylatora komory (%)</label><input id="tuning-chamber" type="number" min="0" max="100" step="1" value="0"><button id="apply-chamber" class="button secondary">Ustaw</button></div><button id="silent-toggle" type="button" class="button secondary" aria-pressed="false">Silent · 50%</button><p class="quiet">Silent zmienia tylko prędkość. Ponowne stuknięcie ustawia 100%.</p></section></article>
+            <article class="card controls"><div class="section-heading"><h2>Sterowanie</h2><span class="quiet">Z POTWIERDZENIEM</span></div><div class="control-buttons"><button class="button secondary" data-action="pause" disabled>Ⅱ Pauza</button><button class="button secondary" data-action="resume" disabled>▷ Wznów</button><button class="button danger" data-action="cancel" disabled>□ Przerwij</button></div><div class="control-buttons" id="hardware-controls">
+<button class="button secondary" type="button" data-hardware="led-toggle" disabled>Przełącz LED</button>
+<button class="button secondary" type="button" data-hardware="home-axes" disabled>Bazuj osie</button>
+</div>
+<div class="control-buttons"><button class="text-button" id="open-files" type="button">Pliki i przesyłanie</button>
+<button class="text-button" id="refresh-controls" type="button">Odśwież stan</button></div>
+<p id="hardware-result" class="quiet" role="status" hidden></p><button id="clear-completed" class="button secondary" type="button" hidden>Potwierdź zakończenie</button><p class="quiet" id="write-status">Sterowanie domyślnie wyłączone w konfiguracji dodatku.</p></article>
+          </div>
+        </div>
+        <div class="bottom-note"><span>↳</span><p>Przesłanie pliku nie uruchamia wydruku.<br><strong>Ty decydujesz, kiedy drukarka zaczyna pracę.</strong></p></div>
+      </section>
+      <section id="files-view" class="view" hidden><div class="files-grid"><article class="card upload-card"><span class="upload-symbol">↑</span><h2>Od pomysłu do pliku.</h2><p>Wyeksportuj pociętą płytę z OrcaSlicer i wybierz plik <strong>.gcode.3mf</strong>.</p><label class="button primary file-picker" for="file-input">Wybierz plik z urządzenia ↗</label><input id="file-input" type="file" accept=".3mf" hidden><p id="upload-status" role="status" hidden></p><div class="upload-facts"><span>JEDNA PŁYTA</span><span>DO 100 MB</span><span>AD5X</span></div><p class="quiet">Najpierw sprawdzimy materiał i wybierzemy sloty IFS. Aplikacja wysyła plik z wyłączonym startem druku.</p></article><article class="card"><div class="section-heading"><h2>Pliki na drukarce</h2><button id="refresh-files" class="text-button">Odśwież ↻</button></div><p class="quiet">Ostatnie zadania z drukarki i pliki przyjęte przez drukarkę po wysłaniu z tej aplikacji.</p><div id="file-list" class="file-list"></div><section id="zmod-files" hidden><h3>Pamięć Z-Mod</h3><div id="zmod-file-list" class="file-list"></div></section><h3>Kolejka i zaplanowane starty</h3><p class="quiet">Pliki z kolejki czekają na ręczny wybór. Tylko zaplanowane pozycje uruchamiają się automatycznie.</p><div id="print-plans"></div></article></div></section>
+      <section id="materials-view" class="view" hidden><article class="card"><div class="section-heading"><div><span class="eyebrow">INTELLIGENT FILAMENT SYSTEM</span><h2>Materiały gotowe do pracy.</h2></div><span class="badge">IFS · 4 SLOTY</span></div><div class="slot-grid large" id="material-slots"></div><p class="quiet">Odczyt z drukarki. Materiał pliku musi zgadzać się z materiałem wybranego slotu; kolory mogą się różnić.</p></article></section>
+      <section id="camera-view" class="view" hidden>
+        <article class="card about" id="printer-screen-panel" hidden>
+          <div class="section-heading"><h2>Ekran drukarki</h2>
+            <button id="printer-screen-toggle" class="button secondary" type="button" aria-pressed="false">Włącz dotyk</button>
+          </div>
+          <img id="printer-screen-image" class="printer-screen-image" alt="Podgląd ekranu AD5X" width="800" height="480">
+          <p id="printer-screen-status" role="status"></p>
+        </article>
+        <article class="card about">
+          <div class="section-heading"><h2>Kamera drukarki</h2><button id="camera-refresh" class="text-button">Odśwież</button></div>
+          <img id="camera-preview" class="camera-preview" alt="Podgląd stołu roboczego" hidden>
+          <div class="control-buttons">
+            <button id="camera-photo" class="button secondary" type="button">Pobierz zdjęcie</button>
+            <button id="camera-record" class="button secondary" type="button">Nagraj film</button>
+          </div>
+          <p id="camera-status" role="status"></p>
+          <div class="section-heading">
+            <h3>Zdjęcia według warstw</h3>
+            <button id="camera-frames-toggle" class="button secondary" type="button" disabled>Zbieraj klatki</button>
+          </div>
+          <p>Klatki zapisują się w Home Assistant. Po zakończeniu możesz pobrać ZIP i złożyć film na komputerze.</p>
+          <div id="camera-frames-status" role="status"></div>
+          <div id="camera-frames-list"></div>
+          <h3>Filmy poklatkowe</h3>
+          <p>W OrcaSlicer dodaj <code>TIMELAPSE_TAKE_FRAME</code> w kodzie G przed zmianą warstwy. Z-Mod zapisze po jednej klatce na wywołanie.</p>
+          <div id="camera-timelapse"></div>
+        </article>
+      </section>
+      <section id="diagnostics-view" class="view" hidden>
+        <div class="overview-grid">
+          <article class="card">
+            <div class="section-heading"><h2>Stan drukarki</h2><button id="diagnostics-refresh" class="text-button">Odśwież</button></div>
+            <div id="diagnostics-status" role="status"></div>
+          </article>
+          <article class="card">
+            <h2>Kalibracja i logi serwisowe</h2>
+            <p>Przed kalibracją zakończ wydruk i opróżnij stół. Procedury wykonuj przy drukarce.</p>
+            <details>
+              <summary>Pozycja obcinacza filamentu</summary>
+              <ol>
+                <li>Na fabrycznym ekranie wybierz <strong>ⓘ → Status → 6/6</strong>.</li>
+                <li>Przytrzymaj przez około 20 sekund przycisk <strong>Execute</strong> przy <strong>Move the extruder to cutter striker position</strong>.</li>
+                <li>Ustaw głowicę strzałkami. Sprawdź cięcie przyciskiem <strong>CutX</strong>. Jeśli głowica uderza lub mechanizm się ślizga, przerwij próbę.</li>
+                <li>Gdy cięcie jest prawidłowe, naciśnij <strong>Set</strong>.</li>
+              </ol>
+              <p>Jeśli fabryczny ekran jest wyłączony w Z-Mod, skorzystaj z osobnej procedury w dokumentacji. <a href="https://wiki.zmod.link/AD5X/#knife-calibration" target="_blank" rel="noopener noreferrer">Instrukcja obcinacza</a></p>
+            </details>
+            <details>
+              <summary>Pozycja tacki na odpady</summary>
+              <p>W <strong>ⓘ → Status → 6/6</strong> przytrzymaj przez około 20 sekund <strong>Execute</strong> przy <strong>Move the extruder to waste tray position</strong>. Ustaw pozycję strzałkami i zatwierdź przyciskiem <strong>Set</strong>.</p>
+              <p><a href="https://wiki.zmod.link/AD5X/#trash-bin-calibration" target="_blank" rel="noopener noreferrer">Instrukcja tacki</a></p>
+            </details>
+            <details>
+              <summary>Siatka stołu i Z-offset</summary>
+              <p>Uruchom poziomowanie z menu kalibracji drukarki lub <strong>BED CALIBRATION</strong> w Fluidd z Z-Mod. Z-offset dopasuj podczas testu pierwszej warstwy. Przy aktywnym fabrycznym ekranie użyj regulacji na drukarce.</p>
+            </details>
+            <details>
+              <summary>Temperatura i kompensacja drgań</summary>
+              <p>W Z-Mod dostępne są strojenie PID dyszy, strojenie PID stołu oraz Input Shaper. Instrukcja opisuje wymagania sprzętowe i dobór temperatury dla każdej procedury.</p>
+              <p><a href="https://wiki.zmod.link/SetupCalibrations/" target="_blank" rel="noopener noreferrer">Kalibracje Z-Mod</a></p>
+            </details>
+            <details>
+              <summary>Przepływ, Pressure Advance i retrakcja</summary>
+              <p>Przygotuj wydruki testowe z menu <strong>Kalibracja</strong> w OrcaSlicerze. Wyniki zapisz w profilu filamentu.</p>
+            </details>
+            <p>Pełne logi firmware można skopiować na USB z ekranu drukarki przez <strong>Device Info → Copy Logs</strong>.</p>
+          </article>
+        </div>
+        <article id="zmod-diagnostics" class="card materials-summary" hidden>
+          <h2>Z-Mod / Moonraker</h2>
+          <div id="zmod-status"></div>
+          <h3>Siatka stołu</h3>
+          <div id="zmod-mesh"></div>
+          <details><summary>Ostatnie komunikaty Klippera</summary><pre id="zmod-messages" class="mono"></pre></details>
+        </article>
+        <article class="card materials-summary">
+          <h2>Zdarzenia z lokalnego API</h2>
+          <p>Do 200 zmian stanu i kodu błędu wykrytych podczas odczytów aplikacji.</p>
+          <div id="diagnostics-events"></div>
+        </article>
+      </section>
+      <section id="settings-view" class="view" hidden><article class="card about"><span class="eyebrow">OTWARTE ŹRÓDŁA. PRYWATNE DANE.</span><h2>Twój sprzęt, Twoje zasady.</h2><div class="settings-row"><label for="ui-language">Język</label><select id="ui-language"><option value="en">English</option><option value="pl">Polski</option></select></div><div class="settings-row"><span>Połączenie z drukarką</span><strong>Lokalne API · LAN</strong></div><div class="settings-row"><span>Model</span><strong>FlashForge AD5X</strong></div><div class="settings-row"><span>Firmware</span><strong id="firmware">—</strong></div><div class="settings-row"><span>Konfiguracja</span><strong>Opcje dodatku Home Assistant</strong></div><p>Dane parowania pozostają na serwerze. Ta aplikacja nie korzysta z konta Flashforge, zewnętrznych fontów, analityki ani chmury producenta.</p><p>Na Androidzie wybierz w menu przeglądarki „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”. Wymagane HTTPS; podgląd przez ingress może zależeć od przeglądarki.</p><p class="quiet">Kamera i pełny menedżer pamięci nie są częścią wersji 0.1. Nie zmieniamy firmware drukarki.</p><section aria-labelledby="notification-title"><h3 id="notification-title">Powiadomienia o wydruku</h3><label><input id="print-notifications" type="checkbox"> Powiadomienia o wydruku</label><p id="notification-help" class="quiet">Powiadomienia działają, gdy aplikacja jest otwarta.</p><ul id="print-notification-events" aria-label="Ostatnie powiadomienia"></ul></section><button id="logout" class="button secondary">Wyloguj sesję aplikacji</button></article></section>
+      <footer>AD5X LOCAL <span>Stworzone dla Twojego domowego warsztatu.</span></footer>
+    </main><nav class="mobile-nav" aria-label="Nawigacja mobilna"></nav>
+  </div>
+  <dialog id="confirm-dialog"><div class="dialog-body"><span class="eyebrow" id="dialog-kicker">SPRAWDŹ PRZED WYSŁANIEM</span><h2 id="dialog-title"></h2><div id="dialog-content"></div><div class="dialog-actions"><button id="dialog-back" class="button secondary">Wróć</button><button id="dialog-ok" class="button primary">Potwierdź</button></div></div></dialog>
+</body></html>

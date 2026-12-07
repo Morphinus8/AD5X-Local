@@ -1,0 +1,44 @@
+name: AD5X Local
+slug: ad5x_local
+version: "0.1.61"
+description: Mobile LAN companion for FlashForge AD5X, with Home Assistant ingress
+arch: [amd64, aarch64]
+startup: application
+boot: auto
+init: true
+stage: experimental
+ingress: true
+ingress_port: 8090
+panel_icon: mdi:printer-3d-nozzle
+panel_title: AD5X Local
+panel_admin: true
+host_network: false
+ports:
+  8090/tcp: null
+ports_description:
+  8090/tcp: Optional standalone interface; requires a separate password
+backup: cold
+options:
+  demo_mode: true
+  printer_host: ""
+  serial_number: ""
+  check_code: ""
+  allow_controls: false
+  allow_uploads: false
+  allow_print_start: false
+  allow_print_tuning: false
+  zmod_enabled: false
+  standalone_password: ""
+  standalone_cookie_secure: true
+schema:
+  demo_mode: bool
+  printer_host: str
+  serial_number: password
+  check_code: password
+  allow_controls: bool
+  allow_uploads: bool
+  allow_print_start: bool
+  allow_print_tuning: bool
+  zmod_enabled: bool
+  standalone_password: password
+  standalone_cookie_secure: bool
